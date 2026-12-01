@@ -52,3 +52,7 @@ the kit SDK). Grade locally with:
 ```
 node kit/cli/makefun.mjs grade-local --kit kit --bot . --driver process
 ```
+
+---
+
+Built for [make.fun](https://make.fun/?ref=sqj6a0rx).
